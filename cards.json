@@ -1,0 +1,515 @@
+{
+    "AM_009":  {
+                   "id":  "AM_009",
+                   "name":  "PATRONO VELADO",
+                   "atk":  "1100",
+                   "type":  "Monster",
+                   "def":  "1120",
+                   "img":  "assets/img/equipo_alfonso/AM_009.png",
+                   "desc":  "N/A"
+               },
+    "AM_021":  {
+                   "id":  "AM_021",
+                   "name":  "BOTARGA DE ALFONZO MARTINEZ ",
+                   "atk":  "300",
+                   "type":  "Monster",
+                   "def":  "300",
+                   "img":  "assets/img/equipo_alfonso/AM_021.png",
+                   "desc":  "N/A"
+               },
+    "GM_020":  {
+                   "id":  "GM_020",
+                   "name":  "GABY MOLINA GOBERNADORA ",
+                   "atk":  "1000",
+                   "type":  "Monster",
+                   "def":  "100",
+                   "img":  "assets/img/equipo_gaby/GM_020.png",
+                   "desc":  "CARTA 1/5 PARA LA VICTORIA IRREVERSIBLE EN LAS URNAS"
+               },
+    "AM_026":  {
+                   "id":  "AM_026",
+                   "name":  "ALFONZO TRÁNSITO ",
+                   "atk":  "500",
+                   "type":  "Monster",
+                   "def":  "0",
+                   "img":  "assets/img/equipo_alfonso/AM_026.png",
+                   "desc":  "N/A"
+               },
+    "GM_005":  {
+                   "id":  "GM_005",
+                   "name":  "BRIGADA TERRITORIAL DE AVANZADA",
+                   "atk":  "1900",
+                   "type":  "Monster",
+                   "def":  "1200",
+                   "img":  "assets/img/equipo_gaby/GM_005.png",
+                   "desc":  "N/A"
+               },
+    "GM_015":  {
+                   "id":  "GM_015",
+                   "name":  "IMPUGNACIÓN",
+                   "atk":  "MÁGICA",
+                   "type":  "Spell",
+                   "def":  "MÁGICA",
+                   "img":  "assets/img/equipo_gaby/GM_015.png",
+                   "desc":  "IMPIDE QUE UN ANIMAL POLÍTICO ATAQUE."
+               },
+    "AM_030":  {
+                   "id":  "AM_030",
+                   "name":  "ALFONZO O.R.S. ",
+                   "atk":  "600",
+                   "type":  "Monster",
+                   "def":  "10",
+                   "img":  "assets/img/equipo_alfonso/AM_030.png",
+                   "desc":  "N/A"
+               },
+    "GM_014":  {
+                   "id":  "GM_014",
+                   "name":  "LLAMADO DE LA LIDEREZA MORAL",
+                   "atk":  "MÁGICA",
+                   "type":  "Spell",
+                   "def":  "MÁGICA",
+                   "img":  "assets/img/equipo_gaby/GM_014.png",
+                   "desc":  "RENACE UN ANIMAL POLÍTICO POR UN TURNO."
+               },
+    "AM_032":  {
+                   "id":  "AM_032",
+                   "name":  "BINOMIO DRON INGENIERO",
+                   "atk":  "1700",
+                   "type":  "Monster",
+                   "def":  "1200",
+                   "img":  "assets/img/equipo_alfonso/AM_032.png",
+                   "desc":  "N/A"
+               },
+    "GM_022":  {
+                   "id":  "GM_022",
+                   "name":  "LUIS NAVARRO",
+                   "atk":  "2300",
+                   "type":  "Monster",
+                   "def":  "2100",
+                   "img":  "assets/img/equipo_gaby/GM_022.png",
+                   "desc":  "SI SOBREVIVE EN DEFENSA, ROBA 1 CARTA ADICIONAL EN TU TURNO."
+               },
+    "GM_007":  {
+                   "id":  "GM_007",
+                   "name":  "REGENERACIÓN",
+                   "atk":  "MÁGICA",
+                   "type":  "Spell",
+                   "def":  "MÁGICA",
+                   "img":  "assets/img/equipo_gaby/GM_007.png",
+                   "desc":  "RENACE UNA CARTA QUE HAYA SIDO DESTRUIDA"
+               },
+    "AM_010":  {
+                   "id":  "AM_010",
+                   "name":  "PATROCINIO DE LA FLOTILLA",
+                   "atk":  "600",
+                   "type":  "Monster",
+                   "def":  "620",
+                   "img":  "assets/img/equipo_alfonso/AM_010.png",
+                   "desc":  "N/A"
+               },
+    "AM_027":  {
+                   "id":  "AM_027",
+                   "name":  "ALFONZO TRÁNSITO ",
+                   "atk":  "500",
+                   "type":  "Monster",
+                   "def":  "0",
+                   "img":  "assets/img/equipo_alfonso/AM_027.png",
+                   "desc":  "N/A"
+               },
+    "GM_011":  {
+                   "id":  "GM_011",
+                   "name":  "efécto búmerang",
+                   "atk":  "MÁGICA",
+                   "type":  "Spell",
+                   "def":  "MÁGICA",
+                   "img":  "assets/img/equipo_gaby/GM_011.png",
+                   "desc":  "EFÉCTO BÚMERANG: SI ES ATACADO, EL DAÑO DEL ATAQUE RECAE EN EL ATACANTE."
+               },
+    "AM_011":  {
+                   "id":  "AM_011",
+                   "name":  "ESPECTACULARES ANÓNIMOS ",
+                   "atk":  "500",
+                   "type":  "Monster",
+                   "def":  "520",
+                   "img":  "assets/img/equipo_alfonso/AM_011.png",
+                   "desc":  "N/A"
+               },
+    "GM_023":  {
+                   "id":  "GM_023",
+                   "name":  "JOSE ALFREDO FLORES ",
+                   "atk":  "2800",
+                   "type":  "Monster",
+                   "def":  "2500",
+                   "img":  "assets/img/equipo_gaby/GM_023.png",
+                   "desc":  "MAGISTRADO DE DISCIPLINA JUDICIAL: TODOS LOS EFECTOS, CARTAS MÁGICAS Y TRAMPAS DEL ADVERSARIO QUEDAN NULAS MIENTRAS ESTÉ EN EL TERRITORIO."
+               },
+    "AM_008":  {
+                   "id":  "AM_008",
+                   "name":  "OPERADOR DE GUERRA SUCIA",
+                   "atk":  "400",
+                   "type":  "Monster",
+                   "def":  "1200",
+                   "img":  "assets/img/equipo_alfonso/AM_008.png",
+                   "desc":  "RESTA 206 VF A LA CARTA QUE ATACÓ."
+               },
+    "GM_003":  {
+                   "id":  "GM_003",
+                   "name":  "DECRETO DEL GOBERNADOR",
+                   "atk":  "500",
+                   "type":  "Monster",
+                   "def":  "500",
+                   "img":  "assets/img/equipo_gaby/GM_003.png",
+                   "desc":  "TODOS LOS ANIMALES POLÍTICOS OBTIENEN +500 VF Y +500 VC."
+               },
+    "AM_031":  {
+                   "id":  "AM_031",
+                   "name":  "BINOMIO DRON INGENIERO",
+                   "atk":  "1700",
+                   "type":  "Monster",
+                   "def":  "1200",
+                   "img":  "assets/img/equipo_alfonso/AM_031.png",
+                   "desc":  "N/A"
+               },
+    "AM_006":  {
+                   "id":  "AM_006",
+                   "name":  "TRÁNSITO MUNICIPAL ",
+                   "atk":  "1400",
+                   "type":  "Monster",
+                   "def":  "1400",
+                   "img":  "assets/img/equipo_alfonso/AM_006.png",
+                   "desc":  "N/A"
+               },
+    "AM_029":  {
+                   "id":  "AM_029",
+                   "name":  "ALFONZO O.R.S. ",
+                   "atk":  "600",
+                   "type":  "Monster",
+                   "def":  "10",
+                   "img":  "assets/img/equipo_alfonso/AM_029.png",
+                   "desc":  "N/A"
+               },
+    "AM_023":  {
+                   "id":  "AM_023",
+                   "name":  "BOTARGA DE ALFONZO MARTINEZ ",
+                   "atk":  "300",
+                   "type":  "Monster",
+                   "def":  "300",
+                   "img":  "assets/img/equipo_alfonso/AM_023.png",
+                   "desc":  "N/A"
+               },
+    "GM_024":  {
+                   "id":  "GM_024",
+                   "name":  "SERGIO ESTEBAN RODRIGUEZ HERRERA",
+                   "atk":  "2700",
+                   "type":  "Monster",
+                   "def":  "2010",
+                   "img":  "assets/img/equipo_gaby/GM_024.png",
+                   "desc":  "TODAS LAS CARTAS DE OPERADOR TERRITORIAL GANAN +1000 DE VF Y +1300 VC."
+               },
+    "GM_002":  {
+                   "id":  "GM_002",
+                   "name":  "DECRETO DEL GOBERNADOR",
+                   "atk":  "500",
+                   "type":  "Monster",
+                   "def":  "500",
+                   "img":  "assets/img/equipo_gaby/GM_002.png",
+                   "desc":  "TODOS LOS ANIMALES POLÍTICOS OBTIENEN +500 VF Y +500 VC."
+               },
+    "AM_019":  {
+                   "id":  "AM_019",
+                   "name":  "ALFONZO MARTINEZ (ALCALDE)",
+                   "atk":  "2800",
+                   "type":  "Monster",
+                   "def":  "2400",
+                   "img":  "assets/img/equipo_alfonso/AM_019.png",
+                   "desc":  "PUEDE SACRIFICAR CARTAS GENÉRICAS PARA EVITAR SER DESTRUÍDO."
+               },
+    "GM_017":  {
+                   "id":  "GM_017",
+                   "name":  "SECUNDARIA",
+                   "atk":  "200",
+                   "type":  "Monster",
+                   "def":  "300",
+                   "img":  "assets/img/equipo_gaby/GM_017.png",
+                   "desc":  "CARTA 1/5 PARA LA VICTORIA IRREVERSIBLE EN LAS URNAS"
+               },
+    "AM_007":  {
+                   "id":  "AM_007",
+                   "name":  "TRÁNSITO MUNICIPAL ",
+                   "atk":  "1400",
+                   "type":  "Monster",
+                   "def":  "1400",
+                   "img":  "assets/img/equipo_alfonso/AM_007.png",
+                   "desc":  "N/A"
+               },
+    "AM_014":  {
+                   "id":  "AM_014",
+                   "name":  "COOPERACHA",
+                   "atk":  "200",
+                   "type":  "Monster",
+                   "def":  "220",
+                   "img":  "assets/img/equipo_alfonso/AM_014.png",
+                   "desc":  "N/A"
+               },
+    "GM_025":  {
+                   "id":  "GM_025",
+                   "name":  "GABY MOLINA SECRETARIA MARAVILLA D ELA EDUCACIÓN ",
+                   "atk":  "3500",
+                   "type":  "Monster",
+                   "def":  "3250",
+                   "img":  "assets/img/equipo_gaby/GM_025.png",
+                   "desc":  "GABY MOLINA SECRETARIA MARAVILLA DE LA EDUCACIÓN: TODAS LAS COMUNIDADES ESCOLARES AUMENTAN SUS VC EN +700. TODAS LAS CARTAS TIPO ANIMAL POLÍTICO PIERDEN SUS EFECTOS EL PRIMER TURNO."
+               },
+    "GM_008":  {
+                   "id":  "GM_008",
+                   "name":  "BODEGAS DE DESPENSAS FILTRADAS",
+                   "atk":  "MÁGICA",
+                   "type":  "Spell",
+                   "def":  "MÁGICA",
+                   "img":  "assets/img/equipo_gaby/GM_008.png",
+                   "desc":  "REDUCE 300 VOTOS DE CASTIGO DE TODOS LOS ANIMALES POLÍTICOS DEL ADVERSARIO."
+               },
+    "GM_010":  {
+                   "id":  "GM_010",
+                   "name":  "ACCESO A UNA VIDA LIBRE DE VIOLENCIA",
+                   "atk":  "MÁGICA",
+                   "type":  "Spell",
+                   "def":  "MÁGICA",
+                   "img":  "assets/img/equipo_gaby/GM_010.png",
+                   "desc":  "BLOQUEA CUALQUIER ATAQUE 3 TURNOS."
+               },
+    "GM_016":  {
+                   "id":  "GM_016",
+                   "name":  "PRIMARIA",
+                   "atk":  "200",
+                   "type":  "Monster",
+                   "def":  "300",
+                   "img":  "assets/img/equipo_gaby/GM_016.png",
+                   "desc":  "CARTA 1/5 PARA LA VICTORIA IRREVERSIBLE EN LAS URNAS"
+               },
+    "AM_004":  {
+                   "id":  "AM_004",
+                   "name":  "TAMAL ENVUELTO",
+                   "atk":  "0",
+                   "type":  "Monster",
+                   "def":  "2200",
+                   "img":  "assets/img/equipo_alfonso/AM_004.png",
+                   "desc":  "N/A"
+               },
+    "AM_001":  {
+                   "id":  "AM_001",
+                   "name":  "TERESITA HERRERA",
+                   "atk":  "900",
+                   "type":  "Monster",
+                   "def":  "800",
+                   "img":  "assets/img/equipo_alfonso/AM_001.png",
+                   "desc":  "N/A"
+               },
+    "AM_018":  {
+                   "id":  "AM_018",
+                   "name":  "SIMPATIZANTE DE A PIÉ",
+                   "atk":  "100",
+                   "type":  "Monster",
+                   "def":  "120",
+                   "img":  "assets/img/equipo_alfonso/AM_018.png",
+                   "desc":  "N/A"
+               },
+    "AM_024":  {
+                   "id":  "AM_024",
+                   "name":  "BOTARGA DE ALFONZO MARTINEZ ",
+                   "atk":  "300",
+                   "type":  "Monster",
+                   "def":  "300",
+                   "img":  "assets/img/equipo_alfonso/AM_024.png",
+                   "desc":  "N/A"
+               },
+    "GM_006":  {
+                   "id":  "GM_006",
+                   "name":  "JUNTOS HAREMOS HISTORIA",
+                   "atk":  "MÁGICA",
+                   "type":  "Spell",
+                   "def":  "MÁGICA",
+                   "img":  "assets/img/equipo_gaby/GM_006.png",
+                   "desc":  "CAMBIA LA FUERZA DE DOS ANIMALES POLÍTICOS."
+               },
+    "AM_017":  {
+                   "id":  "AM_017",
+                   "name":  "SIMPATIZANTE DE A PIÉ",
+                   "atk":  "100",
+                   "type":  "Monster",
+                   "def":  "120",
+                   "img":  "assets/img/equipo_alfonso/AM_017.png",
+                   "desc":  "N/A"
+               },
+    "GM_013":  {
+                   "id":  "GM_013",
+                   "name":  "LLAMADO DEL LIDER MORAL",
+                   "atk":  "MÁGICA",
+                   "type":  "Spell",
+                   "def":  "MÁGICA",
+                   "img":  "assets/img/equipo_gaby/GM_013.png",
+                   "desc":  "RENACE UN ANIMAL POLÍTICO POR UN TURNO."
+               },
+    "AM_012":  {
+                   "id":  "AM_012",
+                   "name":  "CENA DE RECAUDACIÓN SOLIDARIA ",
+                   "atk":  "25",
+                   "type":  "Monster",
+                   "def":  "5",
+                   "img":  "assets/img/equipo_alfonso/AM_012.png",
+                   "desc":  "N/A"
+               },
+    "AM_002":  {
+                   "id":  "AM_002",
+                   "name":  "BURÓCRATA",
+                   "atk":  "200",
+                   "type":  "Monster",
+                   "def":  "2000",
+                   "img":  "assets/img/equipo_alfonso/AM_002.png",
+                   "desc":  "PUEDE PAUSAR EL ATAQUE DEL OPONENTE UN TURNO."
+               },
+    "GM_021":  {
+                   "id":  "GM_021",
+                   "name":  "RAÚL MORÓN",
+                   "atk":  "2800",
+                   "type":  "Monster",
+                   "def":  "2000",
+                   "img":  "assets/img/equipo_gaby/GM_021.png",
+                   "desc":  "GANA +300 VF SI ATACA DIRECTAMENTE A LA VIEJA CLASE POLÍTICA."
+               },
+    "AM_015":  {
+                   "id":  "AM_015",
+                   "name":  "SIMPATIZANTE DE A PIÉ",
+                   "atk":  "100",
+                   "type":  "Monster",
+                   "def":  "120",
+                   "img":  "assets/img/equipo_alfonso/AM_015.png",
+                   "desc":  "N/A"
+               },
+    "GM_012":  {
+                   "id":  "GM_012",
+                   "name":  "JUICIO POLÍTICO",
+                   "atk":  "MÁGICA",
+                   "type":  "Spell",
+                   "def":  "MÁGICA",
+                   "img":  "assets/img/equipo_gaby/GM_012.png",
+                   "desc":  "DESTRUYE TODAS LAS CARTAS EN EL TERRENO DE JUEGO"
+               },
+    "AM_013":  {
+                   "id":  "AM_013",
+                   "name":  "SIMPATIZANTE DE A PIÉ",
+                   "atk":  "110",
+                   "type":  "Monster",
+                   "def":  "130",
+                   "img":  "assets/img/equipo_alfonso/AM_013.png",
+                   "desc":  "N/A"
+               },
+    "GM_004":  {
+                   "id":  "GM_004",
+                   "name":  "GABY MOLINA, PERIODISTA DE PLUMA FEMINISSTA",
+                   "atk":  "MÁGICA",
+                   "type":  "Spell",
+                   "def":  "MÁGICA",
+                   "img":  "assets/img/equipo_gaby/GM_004.png",
+                   "desc":  "NEUTRALIZA TODAS LAS CARTAS EFECTO EN EL TERRENO DE JUEGO."
+               },
+    "AM_003":  {
+                   "id":  "AM_003",
+                   "name":  "CONSULTOR DE LUJO",
+                   "atk":  "0",
+                   "type":  "Monster",
+                   "def":  "1600",
+                   "img":  "assets/img/equipo_alfonso/AM_003.png",
+                   "desc":  "N/A"
+               },
+    "AM_025":  {
+                   "id":  "AM_025",
+                   "name":  "BOTARGA DE ALFONZO MARTINEZ ",
+                   "atk":  "300",
+                   "type":  "Monster",
+                   "def":  "300",
+                   "img":  "assets/img/equipo_alfonso/AM_025.png",
+                   "desc":  "N/A"
+               },
+    "GM_009":  {
+                   "id":  "GM_009",
+                   "name":  "AUDITORIA",
+                   "atk":  "MÁGICA",
+                   "type":  "Spell",
+                   "def":  "MÁGICA",
+                   "img":  "assets/img/equipo_gaby/GM_009.png",
+                   "desc":  "TODAS LAS CARTAS MÁGICAS, TRAMPA O EFECTO DEL RIVAL EN EL TERRENO SE ANULAN."
+               },
+    "AM_028":  {
+                   "id":  "AM_028",
+                   "name":  "ALFONZO O.R.S. ",
+                   "atk":  "600",
+                   "type":  "Monster",
+                   "def":  "10",
+                   "img":  "assets/img/equipo_alfonso/AM_028.png",
+                   "desc":  "N/A"
+               },
+    "GM_001":  {
+                   "id":  "GM_001",
+                   "name":  "MUNDIALITO ESCOLAR",
+                   "atk":  "200",
+                   "type":  "Monster",
+                   "def":  "700",
+                   "img":  "assets/img/equipo_gaby/GM_001.png",
+                   "desc":  "PUEDES SACRIFICAR ESTA CARTA PARA CONVOCAR DIRECTAMENTE UNA DE GABY MOLINA"
+               },
+    "AM_022":  {
+                   "id":  "AM_022",
+                   "name":  "BOTARGA DE ALFONZO MARTINEZ ",
+                   "atk":  "300",
+                   "type":  "Monster",
+                   "def":  "300",
+                   "img":  "assets/img/equipo_alfonso/AM_022.png",
+                   "desc":  "N/A"
+               },
+    "GM_019":  {
+                   "id":  "GM_019",
+                   "name":  "UNIVERSIDAD",
+                   "atk":  "200",
+                   "type":  "Monster",
+                   "def":  "0",
+                   "img":  "assets/img/equipo_gaby/GM_019.png",
+                   "desc":  "CARTA 1/5 PARA LA VICTORIA IRREVERSIBLE EN LAS URNAS"
+               },
+    "AM_005":  {
+                   "id":  "AM_005",
+                   "name":  "TRÁNSITO MUNICIPAL ",
+                   "atk":  "1400",
+                   "type":  "Monster",
+                   "def":  "1400",
+                   "img":  "assets/img/equipo_alfonso/AM_005.png",
+                   "desc":  "N/A"
+               },
+    "AM_020":  {
+                   "id":  "AM_020",
+                   "name":  "ALMA GONZÁLEZ",
+                   "atk":  "700",
+                   "type":  "Monster",
+                   "def":  "600",
+                   "img":  "assets/img/equipo_alfonso/AM_020.png",
+                   "desc":  "N/A"
+               },
+    "AM_016":  {
+                   "id":  "AM_016",
+                   "name":  "SIMPATIZANTE DE A PIÉ",
+                   "atk":  "100",
+                   "type":  "Monster",
+                   "def":  "120",
+                   "img":  "assets/img/equipo_alfonso/AM_016.png",
+                   "desc":  "N/A"
+               },
+    "GM_018":  {
+                   "id":  "GM_018",
+                   "name":  "PREPARATORIAS",
+                   "atk":  "200",
+                   "type":  "Monster",
+                   "def":  "300",
+                   "img":  "assets/img/equipo_gaby/GM_018.png",
+                   "desc":  "CARTA 1/5 PARA LA VICTORIA IRREVERSIBLE EN LAS URNAS"
+               }
+}

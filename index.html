@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duelo Mich TCG - Batalla por Michoacán</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&family=Exo+2:wght@300;600;800&display=swap" rel="stylesheet">
+</head>
+<body class="menu-state" id="game-body">
+    
+    <!-- Audio de Fondo -->
+    <audio id="bg-music" src="assets/audio/Ritos De Acero.mp3" loop></audio>
+
+    <!-- Botón Mute Global -->
+    <div class="top-controls">
+        <button id="btn-mute" class="btn-mute" title="Activar/Desactivar Sonido">🔊</button>
+    </div>
+    <!-- Pantalla de Introducción -->
+    <div id="intro-screen" class="screen active">
+        <video id="intro-video" preload="auto">
+            <source src="assets/video/introflow.mp4" type="video/mp4">
+        </video>
+        <div class="intro-overlay" id="intro-overlay">
+            <button class="btn-start-game" id="btn-start-game">COMENZAR BATALLA</button>
+        </div>
+        <button class="btn-skip-intro hidden" id="btn-skip-intro">SALTAR INTRO</button>
+    </div>
+
+    <!-- Pantalla de Inicio / Menú Principal -->
+    <div id="main-menu" class="screen">
+        <div class="menu-overlay"></div>
+        <div class="menu-content">
+            <div class="logo-container">
+            <div class="animated-logo">
+                <img src="assets/img/logo_anim/logo1.jpg" alt="Logo Frame 1">
+                <img src="assets/img/logo_anim/logo2.jpg" alt="Logo Frame 2">
+                <img src="assets/img/logo_anim/logo3.jpg" alt="Logo Frame 3">
+                <img src="assets/img/logo_anim/logo4.jpg" alt="Logo Frame 4">
+            </div>
+            <p class="tagline">EL TCG MÁS ANIMAL (político)</p>
+        </div>
+            
+            <div class="menu-options">
+                <button id="btn-new-game" class="btn-img-wrapper">
+                    <img src="assets/img/btn_new_game.png" alt="Nueva Partida">
+                </button>
+                <div class="music-menu-item">
+                    <label for="music-select">MÚSICA:</label>
+                    <select id="music-select" class="music-select">
+                        <option value="Ritos De Acero.mp3">Ritos de Acero</option>
+                        <option value="Bienestrack.mp3">Bienestrack</option>
+                        <option value="Ometeotl.mp3">Ometeotl</option>
+                    </select>
+                </div>
+                <button id="btn-gallery" class="btn-secondary">GALERÍA DE ASPIRANTES</button>
+                <button id="btn-difficulty" class="btn-secondary">DIFICULTAD: <span id="current-diff">Campaña Local</span></button>
+                <button id="btn-credits" class="btn-ghost">CRÉDITOS</button>
+            </div>
+            
+            <div id="duel-national" class="locked-legend hidden">
+                <p>🏆 ¡Duelo Nacional! (Próximamente)</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pantalla de Selección de Dificultad -->
+    <div id="diff-screen" class="screen">
+        <div class="back-btn" onclick="showScreen('main-menu')">← Volver</div>
+        <h2>Elige la Intensidad de la Contienda</h2>
+        <div class="diff-options">
+            <div class="diff-card easy" data-level="easy">
+                <h3>Campaña Local</h3>
+                <p>Nivel Inicial - Ideal para nuevos aspirantes.</p>
+                <span class="badge">FÁCIL</span>
+            </div>
+            <div class="diff-card medium" data-level="medium">
+                <h3>Fiesta Intermedia</h3>
+                <p>Competencia real por el territorio.</p>
+                <span class="badge">MEDIO</span>
+            </div>
+            <div class="diff-card hard" data-level="hard">
+                <h3>Elección Estatal</h3>
+                <p>Estrategia pura y dura. Solo para expertos.</p>
+                <span class="badge">DIFÍCIL</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pantalla de Selección de Equipo -->
+    <div id="team-screen" class="screen">
+        <div class="back-btn" onclick="showScreen('main-menu')">← Volver</div>
+        <h2>Selecciona tu Bloque Político</h2>
+        <div class="team-selection">
+            <div class="team-card guinda" id="select-guinda">
+                <div class="team-banner">GUINDA Y LUMINOSO</div>
+                <div class="team-logo">
+                    <!-- Placeholder or SVG for Axolotl -->
+                </div>
+                <h3>Bloque del Futuro y la Transformación</h3>
+                <p>Estrategia basada en el apoyo popular y la regeneración.</p>
+                <button class="btn-select">Elegir Gaby Molina</button>
+            </div>
+            
+            <div class="team-card azul" id="select-azul">
+                <div class="team-banner">AZUL Y SOMBRÍO</div>
+                <div class="team-logo">
+                    <!-- Placeholder or SVG for Eagle -->
+                </div>
+                <h3>Bloque Retrógrada Conservador</h3>
+                <p>Estrategia basada en la contención y el control burocrático.</p>
+                <button class="btn-select">Elegir Alfonso Martínez</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pantalla de Galería de Colección -->
+    <div id="gallery-screen" class="screen">
+        <div class="back-btn" onclick="showScreen('main-menu')">← Volver</div>
+        <h2>Galería de Aspirantes</h2>
+        <div class="collection-stats">Desbloqueadas: <span id="unlocked-count">0</span> / <span id="total-count">0</span></div>
+        <div id="gallery-grid" class="gallery-grid"></div>
+    </div>
+
+    <!-- Interfaz de Juego (Tablero) -->
+    <div id="game-board" class="screen">
+        <!-- Sidebar de Detalles de Carta (Persistent) -->
+        <div id="card-detail-sidebar" class="card-sidebar">
+            <div class="sidebar-inner">
+                <div class="sidebar-art">
+                    <img id="side-img" src="assets/img/back_guinda.png" alt="Arte de la carta">
+                </div>
+                <div class="sidebar-info">
+                    <h2 id="side-name">Animal Político</h2>
+                    <div class="side-type" id="side-type">Especie</div>
+                    <div class="side-stats" id="side-stats">
+                        <div class="side-stat-box">VF: <span id="side-atk">-</span></div>
+                        <div class="side-stat-box">VC: <span id="side-def">-</span></div>
+                    </div>
+                    <div class="side-desc">
+                        <p id="side-desc">Pasa el cursor por una carta para ver sus detalles...</p>
+                    </div>
+                </div>
+                <div class="sidebar-narration">
+                    <h3>BITÁCORA DE BATALLA</h3>
+                    <div id="battle-narration" class="narration-log">
+                        <div class="log-entry">Esperando inicio de campaña...</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="board-container">
+
+            <!-- Stats del Oponente -->
+            <div class="player-stats opponent">
+                <div class="avatar">CPU</div>
+                <div class="bases-container">
+                    <label>Bases:</label>
+                    <div class="bases-bar"><div id="opponent-bases" style="width: 100%;">8000</div></div>
+                </div>
+                <div class="graveyard-stack" id="opponent-graveyard" onclick="openGraveyard('opponent')">
+                    <div class="gy-label">CEM</div>
+                    <div class="gy-card-top"></div>
+                </div>
+            </div>
+
+            <!-- Campo del Oponente -->
+            <div class="field opponent-field">
+                <div class="slot" data-slot="0"></div>
+                <div class="slot" data-slot="1"></div>
+                <div class="slot" data-slot="2"></div>
+                <div class="slot" data-slot="3"></div>
+                <div class="slot" data-slot="4"></div>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="field player-field" id="player-field">
+                <div class="slot" data-slot="0"></div>
+                <div class="slot" data-slot="1"></div>
+                <div class="slot" data-slot="2"></div>
+                <div class="slot" data-slot="3"></div>
+                <div class="slot" data-slot="4"></div>
+            </div>
+
+            <!-- Stats del Jugador -->
+            <div class="player-stats player">
+                <div class="avatar" id="player-avatar">TU</div>
+                <div class="bases-container">
+                    <label>Bases:</label>
+                    <div class="bases-bar"><div id="player-bases" style="width: 100%;">8000</div></div>
+                </div>
+                <div class="graveyard-stack" id="player-graveyard" onclick="openGraveyard('player')">
+                    <div class="gy-label">CEM</div>
+                    <div class="gy-card-top"></div>
+                </div>
+            </div>
+
+            <!-- Mano del Jugador -->
+            <div id="player-hand" class="hand"></div>
+            
+            <!-- Controles / Turno -->
+            <div class="game-controls">
+                <button id="btn-end-turn" class="btn-action">Finalizar Turno</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Selección de Modo -->
+    <div id="play-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <h3>Preparar Animal Político</h3>
+            <div class="modal-options">
+                <button class="btn-mode" onclick="confirmPlay('attack', 'open')">Ataque (Revelada)</button>
+                <button class="btn-mode" onclick="confirmPlay('defense', 'hidden')">Defensa (Tapada)</button>
+                <button class="btn-mode" onclick="confirmPlay('defense', 'open')">Defensa (Revelada)</button>
+                <button class="btn-mode" onclick="confirmPlay('attack', 'hidden')">Ataque (Tapada)</button>
+            </div>
+            <button class="btn-ghost" onclick="closePlayModal()">CANCELAR</button>
+        </div>
+    </div>
+
+    <!-- Modal de Acciones de Carta -->
+    <div id="action-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <h3 id="action-title">Acción de Territorio</h3>
+            <div class="modal-options">
+                <button id="btn-action-attack" class="btn-mode" onclick="executeCardAction('attack')">Atacar</button>
+                <button id="btn-action-swap" class="btn-mode" onclick="executeCardAction('swap')">Cambiar Posición</button>
+                <button id="btn-action-peek" class="btn-mode" onclick="executeCardAction('peek')">Oji-revelar (Peek)</button>
+                <button id="btn-action-sacrifice" class="btn-mode" onclick="executeCardAction('sacrifice')" style="background: #27ae60; color: white;">Sacrificar</button>
+                <button id="btn-action-activate" class="btn-mode hidden" onclick="executeCardAction('activate')">Activar Efecto</button>
+            </div>
+            <button class="btn-ghost" onclick="closeActionModal()">CANCELAR</button>
+        </div>
+    </div>
+
+    <!-- Modal de Elección Táctica (Mundialito) -->
+    <div id="choice-modal" class="modal hidden">
+        <div class="modal-content choice-content">
+            <h2 id="choice-title">Selecciona una Gaby Molina</h2>
+            <div id="choice-grid" class="choice-grid">
+                <!-- Se poblará dinámicamente -->
+            </div>
+            <p>Elige sabiamente: Esta carta se unirá a tu equipo inmediatamente.</p>
+        </div>
+    </div>
+
+    <!-- Modal de Inspección de Carta -->
+    <div id="inspect-modal" class="modal-overlay hidden" onclick="closeInspector()">
+        <div class="modal-content inspect-content" onclick="event.stopPropagation()">
+            <div class="inspect-layout">
+                <div class="inspect-art">
+                    <img id="inspect-img" src="" alt="Arte de la carta">
+                </div>
+                <div class="inspect-info">
+                    <h2 id="inspect-name">Nombre de Carta</h2>
+                    <div class="inspect-type" id="inspect-type">Tipo</div>
+                    <div class="inspect-stats" id="inspect-stats">
+                        <div class="stat-box">VF: <span id="inspect-atk">0</span></div>
+                        <div class="stat-box">VC: <span id="inspect-def">0</span></div>
+                    </div>
+                    <div class="inspect-desc">
+                        <p id="inspect-desc">Descripción de la carta...</p>
+                    </div>
+                </div>
+            </div>
+            <button class="btn-ghost" onclick="closeInspector()">CERRAR</button>
+        </div>
+    </div>
+
+    <!-- Modal de Desbloqueo (Victoria) -->
+    <div id="unlock-modal" class="modal-overlay hidden">
+        <div class="modal-content unlock-content">
+            <h2 class="glow-text">¡NUEVO ASPIRANTE SUMADO!</h2>
+            <div class="unlock-visual">
+                <div class="card-reveal" id="unlock-card-reveal">
+                    <img id="unlock-img" src="" alt="Nueva Carta">
+                </div>
+            </div>
+            <h3 id="unlock-name">Nombre de Carta</h3>
+            <button class="btn-start-game" onclick="closeUnlockModal()">GUARDAR EN GALERÍA</button>
+        </div>
+    </div>
+
+    <!-- Modal de Cementerio (Visualización y Selección) -->
+    <div id="gy-modal" class="modal-overlay hidden" onclick="closeGraveyard()">
+        <div class="modal-content gy-modal-content" onclick="event.stopPropagation()">
+            <h2 id="gy-title">Cementerio</h2>
+            <div id="gy-grid" class="gallery-grid"></div>
+            <button class="btn-ghost" onclick="closeGraveyard()">CERRAR</button>
+        </div>
+    </div>
+
+    <!-- Sistema de Notificaciones -->
+    <div id="game-notifications" class="notifications"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
